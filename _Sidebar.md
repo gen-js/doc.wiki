@@ -1,1 +1,1 @@
-- [Home](Page 2)
+- [Diagram](Diagram)
