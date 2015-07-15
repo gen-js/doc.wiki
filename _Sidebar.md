@@ -1,1 +1,1 @@
-Home[Home](Page 2)
+- [Home](Page 2)
